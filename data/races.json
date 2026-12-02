@@ -1,0 +1,60 @@
+{
+  "source": "https://chapterroute.com/gta-6-races",
+  "total_unique_races": 40,
+  "trophy_wins_required": 20,
+  "completion_100_wins_required": 30,
+  "hubs": {
+    "Hit 'N' Run VC": [
+      "Salton: Shoreline",
+      "Salton: Freeway Run",
+      "Salton: Airport Run",
+      "La Perle: Little Cuba Run",
+      "La Perle: Mural Tour",
+      "Ocean Beach: Rialto Run",
+      "Ocean Beach: Beach Blast",
+      "Gloriana Key: Port Cruise",
+      "Gloriana Key: The Tunnel"
+    ],
+    "Gellhorn International Raceway": [
+      "Basic Loop",
+      "Short Loop",
+      "Intermediate Loop",
+      "Long Loop",
+      "Full Loop",
+      "Basic Loop CCW",
+      "Short Loop CCW",
+      "Intermediate Loop CCW",
+      "Long Loop CCW",
+      "Full Loop CCW",
+      "Rallycross Loop"
+    ],
+    "Animal Crackers": [
+      "Grayson: Red Canyon Run",
+      "Grayson: Farm Tour",
+      "Redshaw's: Strip Mine",
+      "Redshaw's: Mountainside",
+      "Ranchers: Golf Tour",
+      "Ranchers: Log Jam",
+      "Big Pine: Wetlands Circuit",
+      "Big Pine: Landfill"
+    ],
+    "Thrillbilly Mud Club": [
+      "Trash Dash",
+      "Sludge Rush",
+      "Dirt Slam",
+      "Muck Scramble",
+      "Hog Hustle",
+      "Big Mud",
+      "Skid Loop",
+      "Figure 8 Blitz"
+    ],
+    "Ambrosia Raceway": [
+      "Ambrosia Raceway \u2013 Oval",
+      "Ambrosia Raceway \u2013 Figure 8"
+    ],
+    "Boone Speedway": [
+      "Boone Speedway \u2013 Oval",
+      "Boone Speedway \u2013 Figure 8"
+    ]
+  }
+}
